@@ -1,0 +1,154 @@
+
+ .signl_img{grid-area:leftside; background-color: #d9c1f6;}
+ .logsign{
+    grid-area:rightside;
+    padding: 20px; 
+    justify-self: center; /*verical centering*/
+    align-self: center;/*horizental centering*/
+    width:550px;
+    height: 500px;
+   }
+
+ /*#signdiv{
+    background-image: url(image\ 7.png);
+    background-size: cover;
+    box-shadow: 0px 0px 10px rgba(61, 60, 60, 0.715);
+  }*/
+
+ #logdiv{
+    /*background-image: url(image\ 7.png);*/
+    background-color: #d9c1f6;
+    border-radius: 0 38px 38px 0;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    box-shadow: 0px 0px 10px rgba(52, 1, 60, 0.15);
+ }
+
+ div.signl_img>img{ /*cat picture*/
+     position: relative;
+     border-radius: 30px;
+     height: 96vh;
+     top: 14px;
+     left: 70px;
+     width: max-content;
+  }
+
+   h1{/*commun properties*/
+    font-family: "Poppins";
+      color: #E9820C;
+      margin: 20px;
+      font-size: 40px;
+      height:  20px;
+      padding: 20px;
+      font-weight:normal;
+   }
+
+   h1.login{ /*the login ttle specific features*/
+    position :relative;
+     bottom: 30px;
+    left:80px;
+   }
+   h1.login:hover{ /*the login ttle specific features*/
+      color: linear-gradient(#E9820C,#d9c1f6);
+   }
+
+   h1.sign{ 
+    position:relative;
+    bottom:30px;
+    left:20px;
+   }
+ 
+ p{/*inscriver vous text*/
+    font-family: "inter";
+    font-size: x-small;
+    position: relative;
+    width: fit-content;
+    left: 175px;
+    top: 20px;
+    margin: 0%;
+    display: block;
+   }
+
+ #cr_acc{ color: #080613; }
+
+ p>a{ color: #ab81de;/*for the href*/ }
+ a:visited { color: #E9820C; }
+
+ label{
+    position: relative;
+    font-family: "inter";
+    color: #080613;
+    font-size: 14.5px;
+    margin: 1px;
+    left :50px;
+    top:10px;
+  }
+
+  #Fname,#Lname{ /*for the specific boxex of Lname and Fname*/
+    height: 25px;
+    width: 230px;
+    align-content: center;
+   }
+
+  
+ .containersl{ /*login containers*/
+    border-color: #d9c1f6;
+    border-width:  1px ;
+    border-radius: 76px;
+    background-color: transparent;
+    box-shadow: 0px 0px 10px rgba(215, 189, 246, 0.543) ;
+    padding: 10px;
+    margin:20px;
+    height: 57px;
+    width: 490px;
+    align-content: center;
+   }
+
+ /*.containers{
+    border-color: #d9c1f6;
+    border-width:  1px ;
+    border-radius: 76px;
+    background-color: transparent;
+    box-shadow: 0px 0px 10px rgba(217, 193, 246,0.5) ;
+    padding: 10px;
+    margin:20px;
+    height: 25px;
+    width: 490px;
+    align-content: center;
+   }*/
+
+
+ input[type="submit"]{
+    font-family: "inter";
+    border: 1px ,#E9820C, solid;
+    color:#fdf7f2; ;
+    border-width: 0px;
+    border-radius: 76px;
+    background-color: rgba(233, 130, 12,0.8);
+    box-shadow: 0px 0px 10px #E9820C ;
+    padding: 19px;
+    margin:10px;
+    width: 180px;
+    height: 60px;
+    position: relative;
+    left:170px;
+    top:20px;
+   }
+
+  input[type="submit"]:hover { 
+     background-color: #ab81de;
+     box-shadow: 0px 0px 10px #d9bdfc ;
+     transition : background-color 0.4s ease;
+   }
+
+ body{
+    display: grid; 
+            grid-gap: 10px;
+            grid-template-columns :/*minmax(320px, 42vw)*/ 30% 1fr; 
+            grid-template-areas: "leftside rightside";
+    height: 100vh;
+    background-color: #fdf7f2;
+    margin:0 ;
+    padding: 0;
+   }
