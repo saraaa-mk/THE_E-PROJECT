@@ -63,7 +63,7 @@
    h1.sign{ 
     /*position:relative;
     bottom:30px;
-    left:20px;*/ text-align: center;
+    left:20px;*/ text-align: center; color: #e98200;
    }
  
  p{/*inscriver vous text*/
@@ -95,7 +95,7 @@
     font-weight: 600;
     position: relative;
     font-family: "inter";
-     color: #090914;
+     color: ##60477b;
     font-size: 14.5px;
     /* margin: 1px;
     left :50px;
