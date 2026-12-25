@@ -95,7 +95,7 @@
     font-weight: 600;
     position: relative;
     font-family: "inter";
-     color: ##60477b;
+     color: #60477b;
     font-size: 14.5px;
     /* margin: 1px;
     left :50px;
@@ -147,7 +147,7 @@
     color:#ffffff;
     border-radius: 76px;
     background-color: #e98200;
-    box-shadow: 0 0 18px rgba(233, 130, 0, .6);
+    box-shadow: 0 0 22px 4px rgba(233, 130, 0, .65);
     padding: 10px 22px;
     margin: 8px auto 0; 
     width: 200px; justify-self: center;
@@ -162,7 +162,7 @@
 
   input[type="submit"]:hover { 
      background-color: #cf7300;
-     box-shadow: box-shadow: 0 0 10px rgba(233, 130, 0, .6);
+     box-shadow: box-shadow: 0 0 28px 6px rgba(233, 130, 0, .8);
      /* transition : background-color 0.4s ease; */
    }
 
@@ -271,7 +271,7 @@ form{
 .register .logsign{ padding-top: 7vh; padding-bottom: 2vh; }
 .register h1{
     margin-bottom: 12px;
-    font-size: clamp(1.8rem, 5vh, 2.5rem);
+    font-size: 40px;
 }
 /*spacing between registration fields */
 .register form{ gap: 12px; }
