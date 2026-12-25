@@ -3,51 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Register-ExamOn</title>
+  <title>Register - ExamOn</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="auth register-page">
+
+<body class="register">
+    
   <div class="brand">Exam<span>On</span></div>
-  <aside class="picture" aria-hidden="true">
-    <img class="graduation-sticker" src="images/graduation-cat.webp" alt="">
-  </aside>
-  <main class="auth-main">
-    <div class="content">
-      <h1>Create an account</h1>
-      <p class="muted center">Student registration</p>
-      <form method="post">
-        <div class="row">
-        <div class="field">
+  <!--same cat container as login-->
+  <div class="signl_img" id="logdiv">
+    <img src="images/graduation-cat.webp" alt="Graduation cat">
+  </div>
+  <div class="logsign">
+    <h1 class="sign">Create an account</h1>
+    <p class="subtitle">Student registration</p>
+    <form method="post">
+      <div class="row">
+        <div>
           <label for="prenom">First name</label>
-          <input type="text" id="prenom" name="prenom" autocomplete="given-name" required maxlength="50" pattern=".*\S.*">
-          <span class="msg">Please enter your first name.</span>
+          <input type="text" id="prenom" name="prenom" class="containersl" required autocomplete="given-name" maxlength="50">
+          <!--autocomplete its like the browser's suggestion feature-->
         </div>
-        <div class="field">
+        <div>
           <label for="nom">Last name</label>
-          <input type="text" id="nom" name="nom" autocomplete="family-name" required maxlength="50" pattern=".*\S.*">
-          <span class="msg">Please enter your last name.</span>
+          <input type="text" id="nom" name="nom" class="containersl" required autocomplete="family-name" maxlength="50">
         </div>
-        </div>
-        <div class="field">
-          <label for="email">Email address</label>
-          <input type="email" id="email" name="email" placeholder="xxx@example.com" autocomplete="email" required maxlength="100" pattern="[^@\s]+@[^@\s]+\.[^@\s]+">
-          <span class="msg">Please enter a valid e-mail, for example name@gmail.com.</span>
-        </div>
-        <div class="field">
-          <label for="password">Password</label>
-          <input type="password" id="password" name="password" placeholder="At least 8 characters" autocomplete="new-password" required minlength="8">
-          <span class="msg">Your password needs at least 8 characters.</span>
-        </div>
-        <!--the two paswd are not matched (backend)-->
-        <div class="field">
-          <label for="confirmation">Confirm password</label>
-          <input type="password" id="confirmation" name="confirmation" placeholder="Re-enter your password" autocomplete="new-password" required minlength="8">
-          <span class="msg">Please re-enter your password.</span>
-        </div>
-        <button class="btn" type="submit">Create account</button>
-      </form>
-      <p class="center muted">Already have an account? <a href="login.html">Log in</a></p>
-    </div>
-  </main>
+      </div>
+      <div>
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" class="containersl" required placeholder="username@gmail.com" autocomplete="email" maxlength="100">
+      </div>
+      <div>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" class="containersl" required placeholder="At least 8 characters" autocomplete="new-password" minlength="8">
+      </div>
+      <div>
+        <label for="confirmation">Confirm password</label>
+        <input type="password" id="confirmation" name="confirmation" class="containersl" required placeholder="Re-enter your password" autocomplete="new-password" minlength="8">
+      </div>
+
+      <input type="submit" value="Create account">
+    </form>
+    <p id="cr_acc">Already have an account?<a href="login.html">Log in</a></p>
+  </div>
+
 </body>
 </html>
