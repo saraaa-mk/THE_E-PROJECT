@@ -42,9 +42,9 @@
      filter: drop-shadow(0 12px 12px rgba(60, 36, 75, .2));
   }
 
-   h1{/*commun properties-- i changed color for better visual*/
+   h1{/*commun properties*/
     font-family: "Poppins";
-      color: #76549b;
+      color: #a85a00;
       margin: 0 0 12px;
       font-size: 40px;
       font-weight:normal;
@@ -92,6 +92,7 @@
  }
 
  label{
+    font-weight: 600;
     position: relative;
     font-family: "inter";
      color: #60477b;
@@ -143,10 +144,10 @@
  input[type="submit"]{ /*changed stuff*/
     font-family: "inter";
     border: 0;
-    color:#090914;
+    color:#ffffff;
     border-radius: 76px;
-    background-color: #d8c4f2;
-    box-shadow: 0px 0px 18px rgba(171, 129, 222, .4);
+    background-color: #a85a00;
+    box-shadow: 0px 0px 18px rgba(168, 90, 0, .35);
     padding: 10px 22px;
     margin: 8px auto 0; 
     width: 100%;
@@ -161,8 +162,8 @@
    }
 
   input[type="submit"]:hover { 
-     background-color: #ab81de;
-     box-shadow: 0px 0px 10px #d9bdfc ;
+     background-color: #a85a00;
+     box-shadow: 0px 0px 10px rgba(168, 90, 0, .4);
      /* transition : background-color 0.4s ease; */
    }
 
@@ -244,7 +245,7 @@ form{
  padding-right: 18px;
  font-family: "Poppins";
  font-size: 1.3rem;
- color: #76549b;
+ color: #a85a00;
 }
 
 .box h2::before{
