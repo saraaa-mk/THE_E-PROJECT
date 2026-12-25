@@ -56,7 +56,8 @@
     left:80px;*/ text-align: center;
    }
    h1.login:hover{ /*the login ttle specific features*/
-      color: linear-gradient(#E9820C,#d9c1f6);
+      /* color: linear-gradient(#E9820C,#d9c1f6); gradient cant be assigned directly to color */
+      color: #a85a00;
    }
 
    h1.sign{ 
