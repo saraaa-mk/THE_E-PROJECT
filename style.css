@@ -17,7 +17,7 @@
     box-shadow: 0px 0px 10px rgba(61, 60, 60, 0.715);
   }*/
 
- #logdiv{
+  #logdiv {
     /*background-image: url(image\ 7.png);*/
     background-color: #d8c4f2;
     border-radius: 0 38px 38px 0;
@@ -26,9 +26,9 @@
     width: 100%;
     position: relative; /*this*/
     box-shadow: 0px 0px 10px rgba(52, 1, 60, 0.15);
- }
+   }
 
- div.signl_img>img{ /*cat picture-- changed*/
+  div.signl_img>img{ /*cat picture-- changed*/
      position: absolute;
      border-radius: 30px;
      height: 96vh;
@@ -36,15 +36,15 @@
      top: 50%;
      left: 100%; /*between both backgrounds*/
      transform: translate(-50%, -50%);
-     width: auto; 
+     width: max-content; 
      max-width: 75vw; 
      object-fit: contain;
      filter: drop-shadow(0 12px 12px rgba(60, 36, 75, .2));
-  }
+   }
 
    h1{/*commun properties*/
     font-family: "Poppins";
-      color: #a85a00;
+      color: #E9820C;
       margin: 0 0 12px;
       font-size: 40px;
       font-weight:normal;
@@ -52,8 +52,8 @@
 
    h1.login{ /*the login ttle specific features*/
     /*position :relative;
-     bottom: 30px;
-    left:80px;*/ text-align: center; color: #e98200; margin-bottom: 0;
+     bottom: 30px;*/ 
+    left:80px; text-align: center; color: #e98200; margin-bottom: 0;
    }
    h1.login:hover{ /*the login ttle specific features*/
       /* color: linear-gradient(#E9820C,#d9c1f6); gradient cant be assigned directly to color */
@@ -66,10 +66,10 @@
     left:20px;*/ text-align: center; color: #e98200;
    }
  
- p{/*inscriver vous text*/
+  p{/*inscriver vous text*/
     font-family: "inter";
     /* font-size: x-small; too small */
-    font-size: 0.85rem;
+    font-size: 0.7rem;
     position: relative;
     width: fit-content;
     margin: 16px auto 0;
@@ -77,19 +77,19 @@
     color: #5d5767; 
    }
 
- #cr_acc{ color: #080613; text-align: center;}
+ #cr_acc{ color: #080613; text-align: center; margin-top: 9px;}
 
- p>a{ color: #76549b;/*changed color --for the href*/ }
- a{
-  color: #76549b; 
-  font-weight: 600; 
-  text-decoration: none;
- }
+  p>a{ color: #76549b;/*changed color --for the href*/ }
+  a{
+    color: #76549b; 
+    font-weight: 600; 
+    text-decoration: none;
+   }
  a:visited { color: #76549b; }
  a:hover{ /*for better visual brk*/
-  color: #a85a00;
-  text-decoration: underline;
- }
+    color: #a85a00;
+    text-decoration: underline;
+   }
 
  label{
     font-weight: 600;
@@ -99,7 +99,7 @@
     font-size: 14.5px;
     /* margin: 1px;
     left :50px;
-    top:10px; */ margin: 0 0 0 16px;
+    top:10px; */ margin: 0 0 0 14px;
   }
 
   #Fname,#Lname{ /*for the specific boxex of Lname and Fname-- i changed position bch mtkonch scrollable*/
@@ -108,46 +108,50 @@
    }
 
   
- .containersl{ /*login containers --i changed stuff tae register*/
-    border: 1px solid #d8c4f2;
+  .containersl{ /*login containers --i changed stuff tae register*/
+    border: 1px solid #d9c1f6df;
     border-radius: 76px;
     background-color: transparent;
     box-shadow: 0px 0px 14px rgba(216, 196, 242, 0.9) ;
     padding: 10px 20px;
-    height: 57px;
+    height: 58px;
     width: 100%;
     font: "inter";
     color: #090914;
    }
 
-/*for better visual i added this focus thing*/
-.containersl:focus{
- outline: none;
- border-color: #ab81de;
- box-shadow: 0px 0px 14px rgba(171, 129, 222, .4);
-}
+   .containers{/*i added this for the sign in specifically to set new values diff from login since the shadow wa so big for those small containers*/
+     border: 1px solid #d9c1f6df;
+      border-radius: 76px;
+      background-color: transparent;
+      box-shadow: 0px 0px 9px rgba(216, 196, 242, 0.9) ;
+      padding: 10px 20px;
+      height: 45px;
+      width: 100%;
+      font: "inter";
+      color: #090914;
+   }
+   
+   /*for better visual i added this focus thing*/
+  .containersl:focus ,.containers:focus{
+    outline: none;
+    border-color: #ab81de;
+    box-shadow: 0px 0px 14px rgba(98, 68, 136, 0.4);
+   }
 
- /*.containers{
-    border-color: #d9c1f6;
-    border-width:  1px ;
-    border-radius: 76px;
-    background-color: transparent;
-    box-shadow: 0px 0px 10px rgba(217, 193, 246,0.5) ;
-    padding: 10px;
-    margin:20px;
-    height: 25px;
-    width: 490px;
-    align-content: center;
-   }*/
-
+   input::placeholder{/*placeholder manipulation*/
+      font-family: "inter";
+      font-size: small;
+      color: #261a3b6c;
+   }
 
  input[type="submit"]{ /*changed stuff*/
     font-family: "inter";
     border: 0;
-    color:#ffffff;
+    color:#fdf7f2;
     border-radius: 76px;
     background-color: #e98200;
-    box-shadow: 0 0 22px 4px rgba(233, 130, 0, .65);
+    box-shadow: 0 0 22px 3px rgba(233, 130, 12, .6);
     padding: 10px 22px;
     margin: 8px auto 0; 
     width: 200px; justify-self: center;
@@ -161,9 +165,9 @@
    }
 
   input[type="submit"]:hover { 
-     background-color: #cf7300;
-     box-shadow: box-shadow: 0 0 28px 6px rgba(233, 130, 0, .8);
-     /* transition : background-color 0.4s ease; */
+     background-color: #ab81de;
+     box-shadow: 0px 0px 10px #d9bdfc ;
+      transition : background-color 0.4s ease; 
    }
 
  body{
@@ -179,116 +183,122 @@
     padding: 0;
    }
 
-/*stuff li i added to log in*/
-.brand{
- position: absolute;
- top: 20px;
- right: 32px;
- font-family: "Poppins", sans-serif;
- font-size: 1.5rem;
- font-weight: 700;
- color: #76549b;
-}
-.brand span{ color: #a85a00; }
+ /*stuff li i added to log in*/
+ .brand{
+    position: absolute;
+    top: 20px;
+    right: 32px;
+    font-family: "Poppins", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #76549b;
+  }
+ .brand span{ color: #e98200; }
 
-form{
- display: grid;
- gap: 16px;
- text-align: left;
-}
-.subtitle{
- margin: 0 auto 24px;
- color: #765f89;
- font-size: .95rem;
- text-align: center;
-}
+ form{
+    display: grid;
+    gap: 18px;
+    text-align: left;
+  }
 
-.row, .name-row{
- display: grid;
- grid-template-columns: 1fr 1fr;
- gap: 16px;
-}
-.row > div, .name-row > div{ min-width: 0; }
-.row label, .name-row label{
-    display: block;
-    margin-bottom: 6px;
-}
+  .subtitle{
+    margin: 0 auto 24px;
+    color: #765f89;
+    font-size: .95rem;
+    text-align: center;
+   }
 
-.forgot{ justify-self: end; font-size: .85rem; }
-.staff-link{ text-align: center; margin-top: 12px; }
+ .row, .name-row{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+   }
 
-.modal{
- display: none;
- position: fixed;
- inset: 0;
- place-items: center;
- background: rgba(9, 9, 20, .5);
- z-index: 3;
-}
-.modal:target{ display: grid; }
+  .row > div, .name-row > div{ min-width: 0; }
+  .row label, .name-row label{
+     display: block;
+     margin-bottom: 6px;
+   }
 
-.box{
- position: relative;
- width: 90%;
- max-width: 420px;
- padding: 28px;
- border: 1px solid #d8c4f2;
- border-radius: 24px;
- background-color: #f6f1eb;
-}
-.box h2{
- display: flex;
- align-items: center;
- gap: 12px;
- margin: 0 0 12px;
- padding-right: 18px;
- font-family: "Poppins";
- font-size: 1.3rem;
- color: #e98200;
-}
+ .forgot{ justify-self: end; font-size: .85rem; }
+ .staff-link{ text-align: center; margin-top: 7px; }
 
-.box h2::before{
- content: "!";
- display: grid;
- place-items: center;
- width: 38px;
- height: 38px;
- border-radius: 50%;
- background-color: #d8c4f2;
- color: #a85a00;
- flex-shrink: 0;
-}
-.box p{ width: auto; margin: 0; line-height: 1.5; }
-.close{
- position: absolute;
- top: 10px;
- right: 18px;
- font-size: 1.6rem;
- color: #a85a00;
-}
+ .modal{
+    display: none;
+    position: fixed;
+    inset: 0;
+    place-items: center;
+    background: rgba(9, 9, 20, .5);
+    z-index: 3;
+  }
+ .modal:target{ display: grid; }
 
-/*bch registration mtdjich fiha scroll ela hsab ur css it will donc i added these*/
-.register .logsign{ padding-top: 7vh; padding-bottom: 2vh; }
-.register h1{
+ .box{
+    position: relative;
+    width: 90%;
+    max-width: 420px;
+    padding: 28px;
+    border: 1px solid #d8c4f2;
+    border-radius: 24px;
+    background-color: #f6f1eb;
+   }
+
+ .box h2{
+     display: flex;
+     align-items: center;
+     gap: 12px;
+    margin: 0 0 12px;
+    padding-right: 18px;
+    font-family: "Poppins";
+    font-size: 1.3rem;
+    color: #e98200;
+  }
+
+ .box h2::before{
+    content: "!";
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #d8c4f2;
+    color: #e98200;
+    flex-shrink: 0;
+   }
+
+ .box p{ width: auto; margin: 0; line-height: 1.5; }
+ .close{
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    font-size: 1.6rem;
+    color: #a85a00;
+   }
+
+ /*bch registration mtdjich fiha scroll ela hsab ur css it will donc i added these*/
+ .register .logsign{ padding-top: 7vh; padding-bottom: 2vh; }
+ .register h1{
     margin-bottom: 12px;
     font-size: 40px;
-}
-/*spacing between registration fields */
-.register form{ gap: 12px; }
+   }
 
-.register form > div, .register .row > div{
+ /*spacing between registration fields */
+ .register form{ gap: 13px; }
+
+ .register form > div, .register .row > div{
     display: grid;
     gap: 6px;
-}
+  }
 
-.register .containersl{
+ .register .containers{
     height: clamp(40px, 6.5vh, 57px);
     min-width: 0;
-}
+  }
 
-.register input[type="submit"]{
-    height: 50px;
+ .register input[type="submit"]{
+    height: 43px; /*it was big for its space so make it smaller*/
     justify-self: center;
-}
+  }
 
-/*we can add media kima drna f tp later on*/
+  /*we can add media kima drna f tp later on*/
+  /*yes ofc it's required*/
