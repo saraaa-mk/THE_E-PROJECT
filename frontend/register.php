@@ -52,7 +52,7 @@ if(isset($_GET['success']) && $_GET['success']=='1'){
   <div class="logsign">
     <h1 class="sign">Create an account</h1>
     <p class="subtitle">Student registration</p>
-    <form action="/THE-E-PROJECT/backend/register.php" method="post">
+    <form action="../backend/register.php" method="post">
       <div class="row">
         <div>
           <label for="prenom">First name</label>
